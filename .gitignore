@@ -1,0 +1,29 @@
+# .gitignore for .NET projects
+
+# Build outputs
+bin/
+obj/
+publish/
+
+# Installer outputs
+installer/output/
+installer/staging/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+.vs/
+
+# NuGet
+*.nupkg
+packages/
+
+# IDE
+.idea/
+*.swp
+*~
+
+# OS
+Thumbs.db
+.DS_Store

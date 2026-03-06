@@ -1,0 +1,66 @@
+{
+  "exportVersion": "1.0",
+  "exportedAt": "2026-03-04T18:12:47.8108293Z",
+  "workflow": {
+    "id": "0fa2aa2e443d4bc1980b5607480f5a01",
+    "name": "Open Existing Project",
+    "description": "Open an existing project in VS Code and related tools.",
+    "tags": [
+      "coding",
+      "existing-project"
+    ],
+    "steps": [
+      {
+        "$type": "OpenVSCode",
+        "folderPath": "{ProjectPath}",
+        "newWindow": true,
+        "id": "6b4a5c6bdf534b4f82bd6554675855b9",
+        "name": "Open in VS Code",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 0
+      },
+      {
+        "$type": "OpenExplorer",
+        "folderPath": "{ProjectPath}",
+        "id": "80440bc7b1b84345a14bbd581731e7b2",
+        "name": "Open in File Explorer",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 1
+      },
+      {
+        "$type": "OpenUrls",
+        "urls": [
+          "https://github.com/",
+          "https://www.perplexity.ai/"
+        ],
+        "openInNewWindow": false,
+        "delayBetweenUrlsMs": 500,
+        "id": "9bf725ac58c243729a22efe8f93b24ab",
+        "name": "Open project resources",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 2
+      }
+    ],
+    "variables": [
+      {
+        "name": "ProjectPath",
+        "description": "Full path to the project folder",
+        "defaultValue": "",
+        "promptAtRuntime": true,
+        "type": "folderPath",
+        "effectiveDefault": ""
+      }
+    ],
+    "trigger": {
+      "hotKey": "",
+      "showInTray": true
+    },
+    "isPinned": false,
+    "createdAt": "2026-03-04T18:12:47.7094799Z",
+    "modifiedAt": "2026-03-04T18:12:47.7094802Z",
+    "templateId": "open-existing-project"
+  }
+}

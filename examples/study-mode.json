@@ -1,0 +1,83 @@
+{
+  "exportVersion": "1.0",
+  "exportedAt": "2026-03-04T18:12:47.8114586Z",
+  "workflow": {
+    "id": "30bc207b45b449d7895e97ea62afc839",
+    "name": "Study Mode",
+    "description": "Open study resources: course materials, notes, and a focus playlist.",
+    "tags": [
+      "study",
+      "learning"
+    ],
+    "steps": [
+      {
+        "$type": "CreateFolder",
+        "folderPath": "{NotesFolder}\\{CourseName}",
+        "createParents": true,
+        "id": "2ed2b7915f6a49388490853b3bfd1fd5",
+        "name": "Create notes folder",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 0
+      },
+      {
+        "$type": "OpenUrls",
+        "urls": [
+          "{CourseUrl}",
+          "https://www.perplexity.ai/",
+          "https://www.youtube.com/results?search_query=lofi\u002Bstudy\u002Bmusic"
+        ],
+        "openInNewWindow": false,
+        "delayBetweenUrlsMs": 500,
+        "id": "87125b641a794aeda1fd0cfa129be5d0",
+        "name": "Open study resources",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 1
+      },
+      {
+        "$type": "OpenExplorer",
+        "folderPath": "{NotesFolder}\\{CourseName}",
+        "id": "d47cc67789a94d0b84aea34b24296c51",
+        "name": "Open notes folder",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 2
+      }
+    ],
+    "variables": [
+      {
+        "name": "CourseName",
+        "description": "Name of the course/topic",
+        "defaultValue": "",
+        "promptAtRuntime": true,
+        "type": "text",
+        "effectiveDefault": ""
+      },
+      {
+        "name": "CourseUrl",
+        "description": "URL to course material",
+        "defaultValue": "https://learn.microsoft.com/",
+        "promptAtRuntime": true,
+        "type": "text",
+        "effectiveDefault": "https://learn.microsoft.com/"
+      },
+      {
+        "name": "NotesFolder",
+        "description": "Path to notes folder",
+        "defaultValue": "D:\\Notes",
+        "promptAtRuntime": true,
+        "type": "folderPath",
+        "effectiveDefault": "D:\\Notes"
+      }
+    ],
+    "trigger": {
+      "hotKey": "",
+      "showInTray": true
+    },
+    "isPinned": false,
+    "createdAt": "2026-03-04T18:12:47.7098045Z",
+    "modifiedAt": "2026-03-04T18:12:47.7098047Z",
+    "templateId": "study-mode"
+  }
+}

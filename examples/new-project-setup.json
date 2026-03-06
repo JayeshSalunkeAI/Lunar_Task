@@ -1,0 +1,85 @@
+{
+  "exportVersion": "1.0",
+  "exportedAt": "2026-03-04T18:12:47.7117662Z",
+  "workflow": {
+    "id": "36ab47245e9c4025aa94b9a34fac80dd",
+    "name": "New Project Setup",
+    "description": "Create a new project folder, open it in VS Code, File Explorer, and browser tabs.",
+    "tags": [
+      "coding",
+      "new-project"
+    ],
+    "steps": [
+      {
+        "$type": "CreateFolder",
+        "folderPath": "{RootFolder}\\{ProjectName}",
+        "createParents": true,
+        "id": "a5e0fdb3e3b346588f0314a3c59229b4",
+        "name": "Create project folder",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 0
+      },
+      {
+        "$type": "OpenVSCode",
+        "folderPath": "{RootFolder}\\{ProjectName}",
+        "newWindow": true,
+        "id": "38d3d47d71e74cd4b0914fc1e75fdf94",
+        "name": "Open in VS Code",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 1
+      },
+      {
+        "$type": "OpenExplorer",
+        "folderPath": "{RootFolder}\\{ProjectName}",
+        "id": "b5a66b1f61274c3f80babe5357964f30",
+        "name": "Open in File Explorer",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 2
+      },
+      {
+        "$type": "OpenUrls",
+        "urls": [
+          "https://www.perplexity.ai/",
+          "https://github.com/",
+          "https://docs.microsoft.com/"
+        ],
+        "openInNewWindow": false,
+        "delayBetweenUrlsMs": 500,
+        "id": "2df8e864547e40c19e3655cc7e517788",
+        "name": "Open browser tabs",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 3
+      }
+    ],
+    "variables": [
+      {
+        "name": "ProjectName",
+        "description": "Name of the new project",
+        "defaultValue": "",
+        "promptAtRuntime": true,
+        "type": "text",
+        "effectiveDefault": ""
+      },
+      {
+        "name": "RootFolder",
+        "description": "Root folder for projects",
+        "defaultValue": "D:\\Projects",
+        "promptAtRuntime": true,
+        "type": "text",
+        "effectiveDefault": "D:\\Projects"
+      }
+    ],
+    "trigger": {
+      "hotKey": "",
+      "showInTray": true
+    },
+    "isPinned": false,
+    "createdAt": "2026-03-04T18:12:47.7082798Z",
+    "modifiedAt": "2026-03-04T18:12:47.7083775Z",
+    "templateId": "new-project-setup"
+  }
+}

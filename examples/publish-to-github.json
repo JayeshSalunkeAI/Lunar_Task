@@ -1,0 +1,73 @@
+{
+  "exportVersion": "1.0",
+  "exportedAt": "2026-03-04T18:12:47.812781Z",
+  "workflow": {
+    "id": "a7b68ef170b3417fbe5752644ef96f1b",
+    "name": "Publish to GitHub",
+    "description": "Initialize git, commit changes, create a GitHub repo, and push.",
+    "tags": [
+      "git",
+      "github",
+      "publish"
+    ],
+    "steps": [
+      {
+        "$type": "GitInitAndFirstCommit",
+        "folderPath": "{ProjectPath}",
+        "commitMessage": "Initial commit",
+        "branchName": "main",
+        "id": "e16a547e78ef4c4faf659fb641fef6f8",
+        "name": "Initialize Git \u0026 commit",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 0
+      },
+      {
+        "$type": "GitHubCreateRepoAndPush",
+        "folderPath": "{ProjectPath}",
+        "repoName": "{RepoName}",
+        "isPrivate": true,
+        "remoteName": "origin",
+        "id": "65c9ebdf9c9b4680bb1b4c36483deec9",
+        "name": "Create GitHub repo \u0026 push",
+        "isEnabled": true,
+        "continueOnError": false,
+        "order": 1
+      }
+    ],
+    "variables": [
+      {
+        "name": "ProjectPath",
+        "description": "Path to the project",
+        "defaultValue": "",
+        "promptAtRuntime": true,
+        "type": "folderPath",
+        "effectiveDefault": ""
+      },
+      {
+        "name": "RepoName",
+        "description": "GitHub repo name (leave empty for folder name)",
+        "defaultValue": "",
+        "promptAtRuntime": true,
+        "type": "text",
+        "effectiveDefault": ""
+      },
+      {
+        "name": "IsPrivate",
+        "description": "true or false",
+        "defaultValue": "true",
+        "promptAtRuntime": true,
+        "type": "text",
+        "effectiveDefault": "true"
+      }
+    ],
+    "trigger": {
+      "hotKey": "",
+      "showInTray": true
+    },
+    "isPinned": false,
+    "createdAt": "2026-03-04T18:12:47.7101119Z",
+    "modifiedAt": "2026-03-04T18:12:47.7101122Z",
+    "templateId": "publish-to-github"
+  }
+}
